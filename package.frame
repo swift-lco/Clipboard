@@ -1,3 +1,8 @@
 import Executable;
 
-let package: Package = .{};
+let package: Package = .{
+    .distribute = .{
+        .products = ["clipboard"],
+        .summary = "Clipboard: reads and writes the clipboard from the terminal",
+    },
+};

@@ -1,5 +1,5 @@
 {
-  "originHash" : "1488b94178c7ab117041de21843e93ef2917d9811afe40ef320bf958a120973f",
+  "originHash" : "d104c4908c0adc31322d371b8e6d0cb5282e347b49f30f78bc6a37dbe7724dfb",
   "pins" : [
     {
       "identity" : "arguments",
@@ -7,25 +7,7 @@
       "location" : "https://github.com/swift-lco/Arguments.git",
       "state" : {
         "branch" : "master",
-        "revision" : "bb9985bc8225bc5300997ce6378d16ad37f92989"
-      }
-    },
-    {
-      "identity" : "atomos",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-lco/Atomos.git",
-      "state" : {
-        "branch" : "master",
-        "revision" : "5ffdb160c4913e02214020eb75ac620900cf2914"
-      }
-    },
-    {
-      "identity" : "testing",
-      "kind" : "remoteSourceControl",
-      "location" : "https://github.com/swift-tooling/Testing.git",
-      "state" : {
-        "branch" : "master",
-        "revision" : "105eecb68c3db99119dff3afeb846b7923abbc85"
+        "revision" : "2bda081993ca8d248718908ccc832e074a10232d"
       }
     }
   ],
